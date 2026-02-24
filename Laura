@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Para minha irmã ❤️</title>
+
+<style>
+
+body{
+
+margin:0;
+padding:0;
+background: linear-gradient(#ff9ecb, #ffcce0);
+font-family: Arial;
+text-align:center;
+color:white;
+
+}
+
+h1{
+
+margin-top:40px;
+font-size:40px;
+
+}
+
+p{
+
+font-size:22px;
+
+}
+
+button{
+
+padding:15px 25px;
+font-size:20px;
+border:none;
+border-radius:10px;
+background:white;
+color:#ff4d88;
+margin-top:20px;
+
+}
+
+/* bonecos */
+
+#abraco{
+
+display:none;
+font-size:100px;
+margin-top:30px;
+animation: crescer 1s;
+
+}
+
+@keyframes crescer{
+
+from{
+
+transform: scale(0);
+
+}
+
+to{
+
+transform: scale(1);
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Eu te amo irmã ❤️</h1>
+
+<p>
+
+Você é muito especial para mim<br>
+
+Obrigado por existir<br>
+
+Eu sempre vou te amar 💕
+
+</p>
+
+<button onclick="mostrarAbraco()">
+
+Clique para receber um abraço
+
+</button>
+
+<div id="abraco">
+
+🧍‍♂️💖🧍‍♀️
+
+</div>
+
+<script>
+
+function mostrarAbraco(){
+
+document.getElementById("abraco").style.display="block";
+
+}
+
+</script>
+
+</body>
+
+</html>
